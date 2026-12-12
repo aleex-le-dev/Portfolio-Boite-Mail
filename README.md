@@ -60,11 +60,11 @@ Portfolio moderne et interactif présentant mes compétences de développeur web
 
 ## 📱 Aperçus de l'application
 
-![Aperçu 1](./src/assets/projet/portfolio/portfolio1.png)
-![Aperçu 2](./src/assets/projet/portfolio/portfolio2.png)
-![Aperçu 3](./src/assets/projet/portfolio/portfolio3.png)
-![Aperçu 4](./src/assets/projet/portfolio/portfolio4.png)
-![Aperçu 5](./src/assets/projet/portfolio/portfolio5.png)
+![Aperçu 1](./public/assets/projet/portfolio/portfolio1.png)
+![Aperçu 2](./public/assets/projet/portfolio/portfolio2.png)
+![Aperçu 3](./public/assets/projet/portfolio/portfolio3.png)
+![Aperçu 4](./public/assets/projet/portfolio/portfolio4.png)
+![Aperçu 5](./public/assets/projet/portfolio/portfolio5.png)
 
 
 ## 🎨 Personnalisation
