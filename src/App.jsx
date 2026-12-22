@@ -49,7 +49,7 @@ function App() {
   };
 
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL.startsWith('/') ? import.meta.env.BASE_URL : '/'}>
       {!introDone && !showTransition && <Intro onFinish={handleIntroFinish} />}
       {showTransition && <div className="mailbox-transition" />}
       {introDone && (
